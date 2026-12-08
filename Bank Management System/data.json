@@ -1,0 +1,65 @@
+[
+    {
+        "name": "sonu",
+        "age": 19,
+        "Phone": "7856006989",
+        "email": "sk6969@gmail.com",
+        "pin": "2008",
+        "accountNo": "H08C4U23",
+        "balance": 200
+    },
+    {
+        "name": "sonu",
+        "age": 19,
+        "Phone": "7856006989",
+        "email": "sk3696698@gmail.com",
+        "pin": "2008",
+        "accountNo": "SIKFS0L5",
+        "balance": 5000
+    },
+    {
+        "name": "Happy Kumar",
+        "age": 19,
+        "phone": "7856006996",
+        "email": "hk3969997@gmail.com",
+        "pin": "2007",
+        "accountNo": "RCO58656",
+        "balance": 0,
+        "transactions": []
+    },
+    {
+        "name": "Happy Giri",
+        "age": 18,
+        "phone": "7856006996",
+        "email": "hk3969997@gmail.com",
+        "pin": "2001",
+        "accountNo": "SOM31430",
+        "balance": 55000.0,
+        "transactions": [
+            {
+                "date": "2026-12-08 21:10:01",
+                "type": "Deposit",
+                "amount": 50000.0,
+                "balance": 50000.0
+            },
+            {
+                "date": "2026-12-08 21:10:23",
+                "type": "Withdraw",
+                "amount": 30000.0,
+                "balance": 20000.0
+            },
+            {
+                "date": "2026-12-08 21:11:17",
+                "type": "Deposit",
+                "amount": 50000.0,
+                "balance": 70000.0
+            },
+            {
+                "date": "2026-12-08 21:11:29",
+                "type": "Withdraw",
+                "amount": 15000.0,
+                "balance": 55000.0
+            }
+        ]
+    }
+]
